@@ -1,0 +1,33 @@
+nildata 1
+object
+  schema is "djinn.project.v1"
+  name is "anomalous-assets-frames"
+  version is "v1-rc.1"
+  build is an object
+    driver is "project-unit"
+    licenseFile is "license"
+    versionFile is "version"
+    packageFiles is an array
+      item is "README.md"
+      item is "contact-sheet.svg"
+      item is "dark"
+      item is "high-contrast"
+      item is "icons"
+      item is "light"
+      item is "manifest.json"
+      item is "package.md"
+    end array
+    command is an array
+      item is "../../djinn"
+      item is "run"
+      item is "--"
+      item is "frame-assets-check"
+    end array
+    test is an array
+      item is "../../djinn"
+      item is "run"
+      item is "--"
+      item is "frame-assets-check"
+    end array
+  end object
+end object

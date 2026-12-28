@@ -3,7 +3,7 @@
   "id": "anomalous-native-frames",
   "role": "compiled-recipe-reference-export",
   "generator": "cargo run -p anomalous-desktop-theme --example export_assets --target x86_64-unknown-linux-gnu",
-  "source": "crates/anomalous-desktop-theme/src/assets.rs",
+  "source": "crates/desktop-theme/src/assets.rs",
   "source_view_box": [0, 0, 24, 24],
   "raster_size": {"minimum": 8, "maximum": 32, "samples_per_pixel": 16},
   "control_ids": ["minimize", "maximize", "restore", "close"],

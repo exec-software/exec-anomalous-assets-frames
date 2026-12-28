@@ -16,7 +16,7 @@ are the authoritative source for these generated assets.
 
 Do not edit exported SVGs or the manifest by hand. The authoritative window
 controls are the bounded vectors in
-`crates/anomalous-desktop-theme/src/assets.rs`. Native composition samples
+`crates/desktop-theme/src/assets.rs`. Native composition samples
 those same recipes with integer 4 x 4 coverage; SVG exports retain the original
 round-cap segments. The coverage approximation is native renderer behavior,
 not a promise that a browser's SVG rasterizer returns identical pixels.
